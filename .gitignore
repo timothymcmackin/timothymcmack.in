@@ -3,6 +3,7 @@ node_modules/
 dist/
 .astro/
 .vercel/
+.claude/
 
 
 # Local files I'm keeping around from Jekyll for now
